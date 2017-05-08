@@ -46,6 +46,13 @@ _**Reservoir**_, _**Pressure Booster Pump**_, _**Accumulator Tank**_, _**Solenoi
 
 ## Root Temperature Conditioner
 
+One of challenge of high-pressure aeroponics is the root temperature control. Unlike soil based or deep-water hydroponics, in aeroponics system the root is suspended in the air. Without thermo-capacitor like soil or water, the root temperature is susceptible to greater degree of fluctuation. 
+
+Maintaining lower and staple root temperature will help: 
+
+1. reduce root diseases caused by bacteria;
+
+2. create temperature difference between root and shoot, promoting healthier transpire process, therefore better nutrient delivery.
 
 
 ## Thermo-instalated Root Chamber
