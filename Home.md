@@ -32,6 +32,8 @@ It is the brain and dispatch center. The main responsibilities are
 
 5. providing interface to external automation processes;
 
+For details about sensor and action capacity, pin-out documentation, as well as related APIs, please check out [[Prime Controller]]
+
 
 ## Atomized Nutrient Delivery
 
