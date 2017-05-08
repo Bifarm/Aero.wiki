@@ -39,7 +39,7 @@ Bifarm Aero is a high-pressure aeroponics system. Plant roots suspended in the a
 
 The delivery module consists of:
 
-**Pressure Pump**, **Accumulator Tank**, **Solenoids**, **Atomizers**
+_**Reservoir**, **Pressure Booster Pump**, **Accumulator Tank**, **Solenoids**, **Atomizers**, and optionally **Filters**_
 
 ![Bifarm High Pressure Aeroponics](https://github.com/Bifarm/Aero/blob/master/images/hpa_diagram.png?raw=true)
 
