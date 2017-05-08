@@ -35,7 +35,11 @@ It is the brain and dispatch center. The main responsibilities are
 
 ## Atomized Nutrient Delivery
 
+Bifarm Aero is a high-pressure aeroponics system. Plant roots suspended in the air, and exposed to oxygen. The nutrient is pressurized and atomized through nozzles in a form of non-condensing mist. 
 
+The delivery module consists of:
+
+**Pressure Pump**, **Accumulator Tank**, **Solenoids**, **Atomizers**
 
 ## Root Temperature Conditioner
 
