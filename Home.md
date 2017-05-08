@@ -40,6 +40,12 @@ Bifarm Aero is a high-pressure aeroponics system. Plant roots are suspended in t
 For more information about Aeroponics, follow [Wikipedia](https://en.wikipedia.org/wiki/Aeroponics), [what-is-aeroponis](http://aeroponicsdiy.com/what-is-aeroponics/) and benefits of high-pressure aeroponics on [AeroponicsDIY.com](http://aeroponicsdiy.com/make-your-own-high-pressure-aeroponics-system/).
 
 
+
+> Getting right to the point, Aeroponics is the fastest way to grow plants than any other growing method.
+
+>Carbon dioxide in the air is necessary for healthy plant growth. However, oxygen is needed for roots to absorb the nutrients that surround them. True aeroponics is conducted in air enriched with micro-droplets of nutrient water.
+
+
 The delivery module consists of:
 
 _**Reservoir**_, _**Pressure Booster Pump**_, _**Accumulator Tank**_, _**Solenoids**_, _**Atomizers**_, and optionally _**Filters**_. For details, check out [[HPA Nutrient Delivery]]
