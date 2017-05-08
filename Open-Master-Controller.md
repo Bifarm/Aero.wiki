@@ -10,7 +10,6 @@ The master controller is
 * wired Ethernet,
 * up to 4 standard UVC cameras
 * standard 2.54mm pitch IO pins for sensors and drivers
-* 2 ultrasound liquid level sensors
 * extendable with Satellite Controllers 
 * extra 24V, 5V, and 3.3V IOs for external components
 
@@ -25,7 +24,13 @@ The master controller is
 * Multi-band adjustable LED light control
 * 24VDC solid state relay driver for solenoids
 * 3 of 24VDC driver for pumps
+* 2 ultrasound liquid level sensors
+* habitat door lock, sensor, indicator ready
 * extra analog and digital circuit sensors
 
+![Master Controller Pinout](https://github.com/Bifarm/Aero/blob/master/images/master_controller_pinout.png?raw=true)
+
+Input: 24VDC
+Max current: 6A
 
 
