@@ -18,8 +18,30 @@ The main goals are to provide desired habitats for plants with less efforts.
 
 ## The main modules
 
-1. Master controller
+### Prime Controller
 
-2. 
+It is the brain and dispatch center. The main responsibilities are 
+
+1. providing grow plan run-time to execute the control instructions;
+
+2. detecting and monitoring via sensors environment conditions, such as temperature and humidity;
+
+3. dispatching orders to modules to make necessary adjustment on environment conditions;
+
+4. taking instructions/feedbacks from humane as well as sending notifications and alerts;
+
+5. providing interface to external automation processes;
+
+
+### Atomized Nutrient Delivery
+
+
+
+### Root Temperature Conditioner
+
+
+
+### Thermo-instalated Root Chamber
+
 
 
