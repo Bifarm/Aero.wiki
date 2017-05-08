@@ -2,8 +2,10 @@
 
 The Open Master Controller will manage your entire aeroponic garden. It handles all aspects of timing, scheduling, I/O of sensors, logging, alerting and notifications. 
 
+## Hardware 
+
 The master controller is 
-* combination of quad-core ARMv8 CPU and Atmega 2560 micro processor, 
+* combination of quad-core ARMv8 CPU and Atmega 2560 MPU, 
 * with 8GB storage space, 
 * supporting 802.11n Wireless LAN, 
 * Bluetooth Low Energy (BLE) for discovery, 
@@ -32,5 +34,12 @@ The master controller is
 
 ![Master Controller Pinout](https://github.com/Bifarm/Aero/blob/master/images/master_controller_pinout.png?raw=true)
 
+## Software and APIs
 
+The controller provide web-based APIs for total user total control. It uses JWT token authentication for both local only, and cloud based remote access. All remote access is through https protocol with encryption. 
 
+The web api documentation and javascript library will be added as an open source soon.
+
+## Discovery
+
+There are multiple way of discover the system: mDNS (bonjour), BLE discovery, and Cloud Name Service (for internet connected appliances).
