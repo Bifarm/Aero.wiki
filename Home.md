@@ -42,7 +42,7 @@ For more information about Aeroponics, follow [Wikipedia](https://en.wikipedia.o
 
 The delivery module consists of:
 
-_**Reservoir**_, _**Pressure Booster Pump**_, _**Accumulator Tank**_, _**Solenoids**_, _**Atomizers**_, and optionally _**Filters**_. For details, check [[HPA Nutrient Delivery]]
+_**Reservoir**_, _**Pressure Booster Pump**_, _**Accumulator Tank**_, _**Solenoids**_, _**Atomizers**_, and optionally _**Filters**_. For details, check out [[HPA Nutrient Delivery]]
 
 ## Root Temperature Conditioner
 
