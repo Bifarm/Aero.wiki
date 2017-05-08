@@ -41,6 +41,9 @@ The delivery module consists of:
 
 **Pressure Pump**, **Accumulator Tank**, **Solenoids**, **Atomizers**
 
+![Bifarm High Pressure Aeroponics](https://github.com/Bifarm/Aero/blob/master/images/hpa_diagram.png?raw=true)
+
+
 ## Root Temperature Conditioner
 
 
