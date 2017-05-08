@@ -37,6 +37,9 @@ It is the brain and dispatch center. The main responsibilities are
 
 Bifarm Aero is a high-pressure aeroponics system. Plant roots are suspended in the air, and exposed to oxygen. The nutrient is pressurized and atomized through nozzles in a form of non-condensing mist. 
 
+For more information about Aeroponics, follow [Wikipedia](https://en.wikipedia.org/wiki/Aeroponics), and benefits of [high-pressure aeroponics](http://aeroponicsdiy.com/make-your-own-high-pressure-aeroponics-system/)
+
+
 The delivery module consists of:
 
 _**Reservoir**_, _**Pressure Booster Pump**_, _**Accumulator Tank**_, _**Solenoids**_, _**Atomizers**_, and optionally _**Filters**_
