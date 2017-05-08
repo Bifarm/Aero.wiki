@@ -1,6 +1,6 @@
 # Welcome to the Aero wiki!
 
-Bifarm Aero is an aeroponics toolkit running grow plans. The main goals are to provide desired habitats for plants with less efforts.  
+**_Bifarm Aero_** is an aeroponics toolkit running grow plans. The main goals are to provide desired habitats for plants with less efforts.  
 
 ## The core requirements
 
