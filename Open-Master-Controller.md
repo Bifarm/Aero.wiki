@@ -36,9 +36,15 @@ The master controller is
 
 ## Software and APIs
 
-The controller provide web-based APIs for total user total control. It uses JWT token authentication for both local only, and cloud based remote access. All remote access is through https protocol with encryption. 
+The controller provides web-based open APIs for integration and programming. It uses JWT token authentication for both local only, and cloud based remote access. All remote access is through https protocol with encryption. 
 
-The web api documentation and javascript library will be added as an open source soon.
+The web api documentation and javascript library, as well as cross platform mobile app (iOS, Android) will be released as open source projects soon. 
+
+
+## Grow Plans
+
+In addition to the APIs for external control, the controller also hosts grow plan runtime to execute grow plan. The grow plan runtime and specification will be released as an open source project soon. 
+
 
 ## Discovery
 
