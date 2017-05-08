@@ -12,6 +12,8 @@ The master controller is
 * standard 2.54mm pitch IO pins for sensors and drivers
 * extendable with Satellite Controllers 
 * extra 24V, 5V, and 3.3V IOs for external components
+* input: 24VDC
+* max current: 6A
 
 
 80 pins of sensors and drivers, allows:
@@ -30,7 +32,5 @@ The master controller is
 
 ![Master Controller Pinout](https://github.com/Bifarm/Aero/blob/master/images/master_controller_pinout.png?raw=true)
 
-Input: 24VDC
-Max current: 6A
 
 
