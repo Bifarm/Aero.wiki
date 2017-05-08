@@ -1,8 +1,8 @@
-Welcome to the Aero wiki!
+# Welcome to the Aero wiki!
 
 Bifarm Aero is an aeroponics toolkit running grow plans. The main goals are to provide desired habitats for plants with less efforts.  
 
-##The core requirements:
+## The core requirements
 
 1. Insulation: The plant habitats are insulated from environments.
 2. Control: The system can control habitats' internal climate, such as light exposure.
