@@ -1,0 +1,3 @@
+# Open Master Controller
+
+The Open Master Controller will manage your entire aeroponic garden. It handles all aspects of timing, scheduling, I/O of sensors, logging, alerting and notifications. Running the Bifarm Open software it includes everything needed for a computerized control of a sophisticated true aeroponic system. Components are connected using the including Bifarm component cabling system.
