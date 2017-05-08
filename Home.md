@@ -4,7 +4,7 @@
 
 The main goals are to provide desired habitats for plants with less efforts.  
 
-## The core requirements
+# The core requirements
 
 1. **Insulation**: The habitats are insulated environment for plants.
 
@@ -16,9 +16,9 @@ The main goals are to provide desired habitats for plants with less efforts.
 
 5. **Openness**: It provides programming interfaces for other automation processes, such as smart home solutions. 
 
-## The main modules
+# The main modules
 
-### Prime Controller
+## Prime Controller
 
 It is the brain and dispatch center. The main responsibilities are 
 
@@ -33,15 +33,15 @@ It is the brain and dispatch center. The main responsibilities are
 5. providing interface to external automation processes;
 
 
-### Atomized Nutrient Delivery
+## Atomized Nutrient Delivery
 
 
 
-### Root Temperature Conditioner
+## Root Temperature Conditioner
 
 
 
-### Thermo-instalated Root Chamber
+## Thermo-instalated Root Chamber
 
 
-
+## Mobile App
