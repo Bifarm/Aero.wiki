@@ -16,7 +16,7 @@ The main goals are to provide desired habitats for plants with less efforts.
 
 5. **Openness**: It provides programming interfaces for other automation processes, such as smart home solutions. 
 
-# The main modules
+# The major components
 
 ## Open Master Controller
 
