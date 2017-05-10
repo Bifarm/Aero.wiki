@@ -63,7 +63,14 @@ Maintaining lower and staple root temperature will help:
 2. create temperature difference between root and shoot, promoting healthier transpire process, therefore better nutrient delivery.
 
 
-## Thermo-instalated Root Chamber
-
-
 ## Mobile App
+
+The mobile app is the portal to monitor and manage the appliances. 
+
+Main functions:
+
+1. manage the appliance settings such as reservoir level, desired root temperature, pump pressure.
+2. manage/customize the grow plan 
+3. access live images of the plants
+4. receive alerts and notifications
+
