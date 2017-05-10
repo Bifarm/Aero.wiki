@@ -74,3 +74,4 @@ Main functions:
 3. access live images of the plants
 4. receive alerts and notifications
 
+![grow plan](https://github.com/Bifarm/Aero/blob/master/images/GrowPlan.jpg?raw=true)
