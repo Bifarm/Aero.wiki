@@ -18,7 +18,7 @@ The main goals are to provide desired habitats for plants with less efforts.
 
 # The major components
 
-## Open Master Controller
+## Open Controller
 
 It is the brain and dispatch center. The main responsibilities are 
 
@@ -32,7 +32,7 @@ It is the brain and dispatch center. The main responsibilities are
 
 5. providing interface to external automation processes;
 
-For details about sensor and action capacity, pin-out documentation, as well as related APIs, please check out [[Open Master Controller]]
+For details about sensor and action capacity, pin-out documentation, as well as related APIs, please check out [[Open Controller]]
 
 
 ## Atomized Nutrient Delivery
