@@ -1,10 +1,10 @@
-# Open Master Controller
+# Open Controller
 
-The Open Master Controller will manage your entire aeroponic garden. It handles all aspects of timing, scheduling, I/O of sensors, logging, alerting and notifications. 
+The Open Controller will manage your entire aeroponic garden. It handles all aspects of timing, scheduling, I/O of sensors, logging, alerting and notifications. 
 
 ## Hardware 
 
-The master controller is 
+The controller is 
 * combination of quad-core ARMv8 CPU and Atmega 2560 MPU, 
 * with 8GB storage space, 
 * supporting 802.11n Wireless LAN, 
@@ -32,7 +32,7 @@ The master controller is
 * habitat door lock, sensor, indicator ready
 * extra analog and digital circuit sensors
 
-![Master Controller Pinout](https://github.com/Bifarm/Aero/blob/master/images/master_controller_pinout.png?raw=true)
+![Controller Pinout](https://github.com/Bifarm/Aero/blob/master/images/master_controller_pinout.png?raw=true)
 
 ## Software and APIs
 
